@@ -1,0 +1,26 @@
+<svg width="1440" height="620" viewBox="0 0 1440 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="620" rx="18" fill="#0D1117"/>
+  <rect x="20" y="20" width="1400" height="580" rx="14" fill="#111827" stroke="#30363D"/>
+  <circle cx="56" cy="52" r="8" fill="#FF5F56"/>
+  <circle cx="82" cy="52" r="8" fill="#FFBD2E"/>
+  <circle cx="108" cy="52" r="8" fill="#27C93F"/>
+  <text x="720" y="58" text-anchor="middle" fill="#C9D1D9" font-size="22" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">market_tools / market_low_position_screener.py</text>
+
+  <text x="48" y="104" fill="#7EE787" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">$ python3 market_low_position_screener.py --markets hk us --top-n 5 --include-non-low</text>
+  <text x="48" y="144" fill="#8B949E" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Strategy proxy: current price vs MA120, MA120±12%, and 250-day range position.</text>
+
+  <text x="48" y="192" fill="#79C0FF" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Macro Snapshot]</text>
+  <text x="48" y="224" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">gold   | xauusd | 2026-03-23 17:35:08 | current 4380.50 | MA120 4516.9276 | vs MA -3.0204%</text>
+  <text x="48" y="256" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">nasdaq | ^ndq   | 2026-03-23 17:35:25 | current 21933.27 | MA120 23060.4155 | vs MA -4.8878%</text>
+  <text x="48" y="288" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">sp500  | ^spx   | 2026-03-23 17:36:18 | current 6583.52 | MA120 6812.9126 | vs MA -3.3670%</text>
+
+  <text x="48" y="336" fill="#79C0FF" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[HK Tech Stocks In Low Position]</text>
+  <text x="48" y="368" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">03888 | Kingsoft         | price 23.30 | MA120 29.6913 | MA-12% 26.1284 | range 0.0000 | deep_low</text>
+  <text x="48" y="400" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">02382 | Sunny Optical    | price 52.70 | MA120 67.1400 | MA-12% 59.0832 | range 0.0000 | deep_low</text>
+  <text x="48" y="432" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">02018 | AAC Technologies | price 32.00 | MA120 38.4382 | MA-12% 33.8256 | range 0.0000 | deep_low</text>
+  <text x="48" y="464" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">01810 | Xiaomi-W         | price 32.06 | MA120 40.5269 | MA-12% 35.6637 | range 0.0168 | deep_low</text>
+  <text x="48" y="496" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">03690 | Meituan-W        | price 76.55 | MA120 95.6971 | MA-12% 84.2134 | range 0.0199 | deep_low</text>
+
+  <text x="48" y="544" fill="#FFA657" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Summary]</text>
+  <text x="48" y="576" fill="#8B949E" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">A=0 screened, HK=21 screened, US=0 screened, industries=0 screened, skipped 3 items.</text>
+</svg>

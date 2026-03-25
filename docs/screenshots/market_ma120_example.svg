@@ -1,0 +1,18 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="360" rx="18" fill="#0D1117"/>
+  <rect x="20" y="20" width="1240" height="320" rx="14" fill="#111827" stroke="#30363D"/>
+  <circle cx="56" cy="52" r="8" fill="#FF5F56"/>
+  <circle cx="82" cy="52" r="8" fill="#FFBD2E"/>
+  <circle cx="108" cy="52" r="8" fill="#27C93F"/>
+  <text x="640" y="58" text-anchor="middle" fill="#C9D1D9" font-size="22" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">market_tools / market_ma120.py</text>
+
+  <text x="48" y="104" fill="#7EE787" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">$ python3 market_ma120.py --assets gold nasdaq sp500 sse --history-days 1 --range 1y</text>
+
+  <text x="48" y="156" fill="#79C0FF" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Gold Spot / USD] xauusd</text>
+  <text x="48" y="188" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">2026-03-23 | close 4376.47 | MA120 4516.9276 | MA-12% 3974.8963 | MA+12% 5058.9589</text>
+
+  <text x="48" y="236" fill="#79C0FF" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Nasdaq Composite] ^ndq</text>
+  <text x="48" y="268" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">2026-03-23 | close 21907.3050 | MA120 23060.4155 | MA-12% 20293.1657 | MA+12% 25827.6654</text>
+
+  <text x="48" y="316" fill="#8B949E" font-size="16" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Excerpt captured from a real partial-success run on 2026-03-24.</text>
+</svg>

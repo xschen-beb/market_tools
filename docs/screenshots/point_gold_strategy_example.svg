@@ -1,0 +1,24 @@
+<svg width="1400" height="560" viewBox="0 0 1400 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="560" rx="18" fill="#0D1117"/>
+  <rect x="20" y="20" width="1360" height="520" rx="14" fill="#111827" stroke="#30363D"/>
+  <circle cx="56" cy="52" r="8" fill="#FF5F56"/>
+  <circle cx="82" cy="52" r="8" fill="#FFBD2E"/>
+  <circle cx="108" cy="52" r="8" fill="#27C93F"/>
+  <text x="700" y="58" text-anchor="middle" fill="#C9D1D9" font-size="22" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">market_tools / point_gold_strategy_screener.py</text>
+
+  <text x="48" y="104" fill="#7EE787" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">$ python3 point_gold_strategy_screener.py --selected-limit 12 --top-n 8 --include-watch --include-sell --no-progress</text>
+  <text x="48" y="144" fill="#C9D1D9" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Point-Gold strategy screener</text>
+  <text x="48" y="176" fill="#8B949E" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Annual reports used: 2022-12-31, 2023-12-31, 2024-12-31</text>
+  <text x="48" y="208" fill="#8B949E" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Universe summary: quotes_total=5490, selected_by_fundamentals=12, with_ma=12, buy=0, watch=8, sell=4</text>
+
+  <text x="48" y="256" fill="#79C0FF" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Watch Zone]</text>
+  <text x="48" y="288" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">601668 | 中国建筑 | 房屋建设Ⅱ | price 4.84 | MA120 5.2593 | buy 4.6282 | dist +4.5760% | watch</text>
+  <text x="48" y="320" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">600887 | 伊利股份 | 饮料乳品 | price 25.49 | MA120 27.3905 | buy 24.1036 | dist +5.7517% | watch</text>
+  <text x="48" y="352" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">000651 | 格力电器 | 白色家电 | price 36.94 | MA120 39.1129 | buy 34.4194 | dist +7.3233% | watch</text>
+  <text x="48" y="384" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">000333 | 美的集团 | 白色家电 | price 73.37 | MA120 77.1328 | buy 67.8768 | dist +8.0929% | watch</text>
+
+  <text x="48" y="432" fill="#FFA657" font-size="20" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">[Sell Zone]</text>
+  <text x="48" y="464" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">600188 | 兖矿能源 | 煤炭开采 | price 20.76 | MA120 15.1842 | sell 17.0064 | dist +22.0720% | sell</text>
+  <text x="48" y="496" fill="#C9D1D9" font-size="18" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">601225 | 陕西煤业 | 煤炭开采 | price 27.23 | MA120 22.7323 | sell 25.4602 | dist +6.9512% | sell</text>
+  <text x="48" y="528" fill="#8B949E" font-size="16" font-family="SFMono-Regular, Consolas, Menlo, Monaco, 'PingFang SC', 'Microsoft YaHei', monospace">Snapshot captured from a real run on 2026-03-24.</text>
+</svg>
